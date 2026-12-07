@@ -31,7 +31,7 @@
     BRAND: 'ЯКатолик',
     APP_NAME: 'Редакция',
     API_BASE: String(override.API_BASE || params.api || TIMEWEB).replace(/\/$/, ''),
-    API_FALLBACKS: [TIMEWEB],
+    API_FALLBACKS: [TIMEWEB, 'https://portal.72-56-99-181.sslip.io'],
     ADMIN_TOKEN: override.ADMIN_TOKEN || params.token || storedToken || '',
     PORTAL_URL: override.PORTAL_URL || (
       /github\.io/i.test(location.host)
